@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="table.css">
+</head>
+<body>
+    <br><hr><br>
+    <div class="box">
+        <b>[단계 2] makeTable02.php (POST) 테스트 용</b><br>
+        <form method="post" action="./makeTable2.php">
+            <label for="">타입(A: 월 ~ 금,  B: 월 ~ 토): </label>
+            <input type="text" name="type">
+            <br>
+            <label for="">시작시간: </label>
+            <input type="text" name="start">
+            <br>
+            <label for="">종료시간: </label>
+            <input type="text" name="end">
+            <br>
+            <input type="submit">
+        </form>
+    </div>
+    <br><hr><br>
+    <div class="box">
+        <b>[단계 3] makeTable03.php (GET) 테스트 용</b><br>
+        <form method="GET" action="./makeTable3.php">
+            <label for="">타입(A: 월 ~ 금,  B: 월 ~ 토): </label>
+            <input type="text" name="type">
+            <br>
+            <label for="">시작시간: </label>
+            <input type="text" name="start">
+            <br>
+            <label for="">종료시간: </label>
+            <input type="text" name="end">
+            <br>
+            <input type="submit">
+        </form>
+        <a href="./makeTable3.php?type=A&start=9&end=17" target="_blank">
+            A형 09:00 ~ 17:00
+        </a>
+        <a href="./makeTable3.php?type=A&start=8&end=13" target="_blank">
+            A형 08:00 ~ 13:00
+        </a>
+        <a href="./makeTable3.php?type=B&start=9&end=17" target="_blank">
+            B형 09:00 ~ 17:00
+        </a>
+    </div>
+    <br><hr><br>
+    <div class="box">
+        <b>[단계 4] makeTable04.php (GET + 함수) 테스트 용</b><br>
+        <form method="GET" action="./makeTable4.php">
+            <label for="">타입(A: 월 ~ 금,  B: 월 ~ 토): </label>
+            <input type="text" name="type">
+            <br>
+            <label for="">시작시간: </label>
+            <input type="text" name="start">
+            <br>
+            <label for="">종료시간: </label>
+            <input type="text" name="end">
+            <br>
+            <input type="submit">
+        </form>
+        <a href="./makeTable4.php?type=A&start=9&end=17" target="_blank">
+            A형 09:00 ~ 17:00
+        </a>
+        <a href="./makeTable4.php?type=A&start=8&end=13" target="_blank">
+            A형 08:00 ~ 13:00
+        </a>
+        <a href="./makeTable4.php?type=B&start=9&end=17" target="_blank">
+            B형 09:00 ~ 17:00
+        </a>
+    </div>
+    <br><hr><br>
+    <div class="box">
+        <b>[단계 5] makeTable05.php (GET + C type 추가) 테스트 용</b><br>
+        <form method="GET" action="./makeTable5.php">
+            <label for="">타입(A: 월 ~ 금,  B: 월 ~ 토, C: 일 ~ 토): </label>
+            <input type="text" name="type">
+            <br>
+            <label for="">시작시간: </label>
+            <input type="text" name="start">
+            <br>
+            <label for="">종료시간: </label>
+            <input type="text" name="end">
+            <br>
+            <input type="submit">
+        </form>
+        <a href="./makeTable5.php?type=A&start=9&end=17" target="_blank">
+            A형 09:00 ~ 17:00
+        </a>
+        <a href="./makeTable5.php?type=B&start=8&end=13" target="_blank">
+            B형 08:00 ~ 13:00
+        </a>
+        <a href="./makeTable5.php?type=C&start=9&end=17" target="_blank">
+            C형 09:00 ~ 17:00
+        </a>
+    </div>
+    <br><hr><br>
+</body>
+</html>

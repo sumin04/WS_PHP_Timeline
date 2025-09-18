@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+body{
+    width: 100%;
+    height: 100%;
+}
+table{
+    width: 700px;
+    height: 400px;
+    align-items: center;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+.header{
+    background-color: azure;
+}
+td{
+    width: 160px;
+    display: table-cell;
+    border: 1px solid black;
+}
